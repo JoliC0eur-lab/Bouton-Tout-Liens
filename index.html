@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+/* Notion-friendly */
+html, body{
+    margin:0;
+    padding:0;
+    width:fit-content;
+    height:fit-content;
+    background:transparent;
+    font-family:'Nunito', sans-serif;
+    display:flex;
+    flex-direction:column;
+    gap:10px; /* espace entre les boutons */
+}
+
+/* Boutons 3D (effet hover et clic) */
+.btn{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+
+    padding:12px 26px;
+    border-radius:999px;
+    text-decoration:none;
+    color:#ffffff;
+
+    font-size:15px;
+    font-weight:600;
+    white-space:nowrap;
+
+    transition: transform 0.12s ease, background 0.12s ease;
+}
+
+/* Icônes */
+.btn i{
+    font-size:17px;
+}
+
+/* Hover 3D */
+.btn:hover{
+    transform: translateY(-2px);
+}
+
+/* Clic 3D */
+.btn:active{
+    transform: translateY(4px);
+}
+
+/* Couleurs par bouton */
+.intranet{
+    background:#b0b0b0; /* gris clair */
+}
+.mondossier{
+    background:linear-gradient(145deg, #123a63, #0b2c4a); /* bleu foncé */
+}
+.moodle{
+    background:#ff7f11; /* orange */
+}
+.bunice{
+    background:#4da6ff; /* bleu clair */
+}
+.exanum{
+    background:#ff3b3b; /* rouge */
+}
+.gpli{
+    background:#20b2aa; /* bleu vert */
+}
+.tutorat{
+    background:#00bfff; /* bleu cyan */
+}
+.note{
+    background:#28a745; /* vert */
+}
+.canva{
+    background:#00c4cc; /* couleur Canva approximative */
+}
+</style>
+</head>
+
+<body>
+
+<a href="https://intranet-etu.univ-cotedazur.fr/?ksession=83729d30-8572-4cc7-ac05-5d4e71aa49a8" class="btn intranet" target="_blank" rel="noopener noreferrer">
+    <i class="fa-solid fa-laptop"></i> Intranet
+</a>
+
+<a href="https://mondossierweb.univ-cotedazur.fr/#!etatCivilView" class="btn mondossier" target="_blank" rel="noopener noreferrer">
+    <i class="fa-regular fa-id-card"></i> MonDossierWeb
+</a>
+
+<a href="https://portail-lms.univ-cotedazur.fr/course/9a3ec3be-f434-11ef-8abe-005056953f80" class="btn moodle" target="_blank" rel="noopener noreferrer">
+    <i class="fa-solid fa-graduation-cap"></i> Moodle
+</a>
+
+<a href="https://catalogue.bu.univ-cotedazur.fr/primo-explore/search?vid=UCA" class="btn bunice" target="_blank" rel="noopener noreferrer">
+    <i class="fa-solid fa-book-atlas"></i> BUNICE
+</a>
+
+<a href="https://exanum.univ-cotedazur.fr/2025/my/" class="btn exanum" target="_blank" rel="noopener noreferrer">
+    <i class="fa-brands fa-firefox-browser"></i> ExaNUM
+</a>
+
+<a href="https://glpi.univ-cotedazur.fr/plugins/formcreator/front/wizard.php" class="btn gpli" target="_blank" rel="noopener noreferrer">
+    <i class="fa-solid fa-circle-question"></i> GPLI
+</a>
+
+<a href="https://www.carabinsnicois.fr/phpbb/" class="btn tutorat" target="_blank" rel="noopener noreferrer">
+    <i class="fa-solid fa-staff-snake"></i> TutoratNiçois
+</a>
+
+<a href="https://www.mba-ks.com/convertisseur-de-note/" class="btn note" target="_blank" rel="noopener noreferrer">
+    <i class="fa-solid fa-briefcase"></i> Note/20
+</a>
+
+<a href="https://www.canva.com/projects" class="btn canva" target="_blank" rel="noopener noreferrer">
+    <i class="fa-solid fa-c"></i> Canva
+</a>
+
+</body>
+</html>
